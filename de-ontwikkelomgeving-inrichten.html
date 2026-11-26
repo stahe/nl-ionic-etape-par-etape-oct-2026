@@ -1,0 +1,1083 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Stapsgewijze inleiding tot het mobiele framework [Ionic]">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/nl-ionic-etape-par-etape-oct-2026/de-ontwikkelomgeving-inrichten.html">
+      
+      
+        <link rel="prev" href="inleiding.html">
+      
+      
+        <link rel="next" href="aan-de-slag-met-ionic.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>2. De ontwikkelomgeving inrichten - Stapsgewijze inleiding tot het mobiele framework [Ionic]</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "Stapsgewijze inleiding tot het mobiele framework [Ionic]";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#2-de-ontwikkelomgeving-inrichten" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="Stapsgewijze inleiding tot het mobiele framework [Ionic]" class="md-header__button md-logo" aria-label="Stapsgewijze inleiding tot het mobiele framework [Ionic]" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Stapsgewijze inleiding tot het mobiele framework [Ionic]
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              2. De ontwikkelomgeving inrichten
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Overschakelen naar donkere modus"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Overschakelen naar donkere modus" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Overschakelen naar lichte modus"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Overschakelen naar lichte modus" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/nl-ionic-etape-par-etape-oct-2026" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="Stapsgewijze inleiding tot het mobiele framework [Ionic]" class="md-nav__button md-logo" aria-label="Stapsgewijze inleiding tot het mobiele framework [Ionic]" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Stapsgewijze inleiding tot het mobiele framework [Ionic]
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/nl-ionic-etape-par-etape-oct-2026" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Welkom
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="inleiding.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Inleiding
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. De ontwikkelomgeving inrichten
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="de-ontwikkelomgeving-inrichten.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. De ontwikkelomgeving inrichten
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#21-de-tools-installeren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1. De tools installeren
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#22-de-ionic-client-installeren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2. De Ionic-client installeren
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#23-android-studio-en-de-opdrachtregeltools-van-android" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3. Android Studio en de opdrachtregeltools van Android
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#24-een-android-emulator-inrichten" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4. Een Android-emulator inrichten
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#25-de-android-telefoon-voorbereiden" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5. De Android-telefoon voorbereiden
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="aan-de-slag-met-ionic.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Aan de slag met Ionic
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="componenten.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Componenten
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="routing.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Routing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="asynchrone-bewerkingen-en-gedeelde-toestand.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Asynchrone bewerkingen en gedeelde toestand
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="internationalisering.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Internationalisering
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="de-rdvmedecins-server-een-blackbox.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. De RdvMedecins-server, een blackbox
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="communiceren-met-de-server.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Communiceren met de server
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="tussentijdse-conclusie.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Tussentijdse conclusie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="casus-de-ionic-client-voor-de-applicatie-rdvmedecins.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. Casus: de Ionic-client voor de applicatie RdvMedecins
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="uitrol.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12. Uitrol
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="conclusie.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13. Conclusie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="bijlagen.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Bijlagen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="2-de-ontwikkelomgeving-inrichten">2. <span style="color: #2e74b5">De ontwikkelomgeving inrichten</span></h1>
+<h2 id="21-de-tools-installeren">2.1. <span style="color: #2e74b5">De tools installeren</span></h2>
+<ol>
+<li><strong>Node.js</strong>: download en installeer versie 24 (LTS) van <a href="https://nodejs.org/"><u><span style="color: #0563c1">nodejs.org</span></u></a>. <em>[Angular CLI]</em> 22 vereist <em>[Node.js]</em> 22.22.3 (of een nieuwere versie 22), 24.15 of hoger, of 26 en later: met een oudere versie kan het commando <em>[ng]</em> niet worden uitgevoerd. Het installatieprogramma installeert ook <em>[npm]</em>, de pakketbeheerder van <em>[Node.js]</em>. Controleer de installatie in een terminal:</li>
+</ol>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
+<span class="normal"><a href="#__codelineno-0-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a>node --version
+<a id="__codelineno-0-2" name="__codelineno-0-2"></a>npm --version
+</code></pre></div></td></tr></table></div>
+<ol>
+<li>
+<p><strong>Visual Studio Code</strong> (<em>[VS Code]</em>): gratis te downloaden op <a href="https://code.visualstudio.com/"><u><span style="color: #0563c1">code.visualstudio.com</span></u></a>. Installeer de extensies <em>[Angular Language Service]</em> (automatisch aanvullen en valideren in <em>[HTML]</em>-templates) en <em>[Ionic]</em> (commando&#x27;s voor <em>[Ionic]</em> en <em>[Capacitor]</em> in de editor). Ondersteuning voor <em>[TypeScript]</em> is al geïntegreerd in <em>[VS Code]</em>.</p>
+</li>
+<li>
+<p><strong>Chrome</strong>: de browser waarmee de applicatie wordt ontwikkeld (<a href="https://www.google.com/chrome/"><u><span style="color: #0563c1">google.com/chrome</span></u></a>). Met de ontwikkelaarstools (F12) kunt u de applicatie op telefoonformaat weergeven en ook de op de telefoon geïnstalleerde applicatie debuggen (zie de bijlagen).</p>
+</li>
+<li>
+<p><strong>MySQL 8</strong> (of <strong>MariaDB</strong>): alleen vereist voor de JSON-server. Installeer het bijvoorbeeld via <a href="https://laragon.org/"><u><span style="color: #0563c1">Laragon</span></u></a> (onder <em>[Windows]</em>), <a href="https://www.apachefriends.org/"><u><span style="color: #0563c1">XAMPP,</span></u></a> of rechtstreeks via <a href="https://dev.mysql.com/downloads/mysql/"><u><span style="color: #0563c1">MySQL Community Server</span></u></a>. Een grafisch beheerprogramma (<em>[HeidiSQL]</em>, <em>[phpMyAdmin]</em>, <em>[MySQL Workbench]</em>, <em>[DBeaver]</em>...) maakt de rest van het proces eenvoudiger. Deze cursus gebruikt <em>[Laragon]</em>.</p>
+</li>
+</ol>
+<h2 id="22-de-ionic-client-installeren">2.2. <span style="color: #2e74b5">De Ionic-client installeren</span></h2>
+<p>Bij <em>[Flutter]</em> moest u een SDK installeren: het framework, de taal <em>[Dart]</em> en de bijbehorende tools, die voor alle projecten gelden. Bij <em>[Ionic]</em> hoeft u geen SDK te installeren: <em>[Angular]</em>, <em>[Ionic]</em>, <em>[Capacitor]</em>, de <em>[TypeScript]</em>-compiler en de bijbehorende opdrachtregeltools (<em>[ng]</em>, <em>[cap]</em>) zijn gewone <em>[npm]</em>-pakketten, die zijn gedeclareerd in het bestand <em>[package.json]</em> van elk project en worden geïnstalleerd in de map <em>[node_modules/]</em> ervan. Elk project heeft zo zijn eigen versies, en twee projecten kunnen verschillende versies van <em>[Angular]</em> gebruiken zonder elkaar te storen.</p>
+<p>De <em>[Ionic]</em>-client voor een project installeren betekent dus de pakketten ervan installeren. Open in <em>[VS Code]</em> de projectmap (menu File / Open Folder, bijvoorbeeld de map <em>[examples_ionic]</em>), open vervolgens een console (menu Terminal / New Terminal) en typ:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1"></a>npm install
+</code></pre></div></td></tr></table></div>
+<p>Dit commando downloadt de pakketten die zijn beschreven in <em>[package.json]</em> (samen met hun afhankelijkheden: enkele honderden pakketten, in totaal een paar honderd megabyte) in de exacte versies die zijn vermeld in <em>[package-lock.json]</em>. U hoeft dit commando alleen opnieuw uit te voeren als u een pakket toevoegt of een versie wijzigt.</p>
+<p>De tools van het project worden vervolgens gestart via <strong><em>[npx]</em></strong>, dat het commando uitvoert voor een pakket dat binnen het project is geïnstalleerd (zonder <strong><em>[npx]</em></strong> zou de console zoeken naar een commando dat voor het hele systeem is geïnstalleerd). Het commando <strong><em>[npx ng version]</em></strong> controleert de installatie van <em>[Angular]</em>:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1"></a>npx ng version
+</code></pre></div></td></tr></table></div>
+<p>Het resultaat ziet er ongeveer zo uit (hier onder <em>[Linux]</em>; onder <em>[Windows]</em> toont de regel <em>[Operating System]</em> de waarde <em>[win32 x64]</em>):</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-3-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-3-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-3-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-3-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-3-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-3-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-3-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-3-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-3-10">10</a></span>
+<span class="normal"><a href="#__codelineno-3-11">11</a></span>
+<span class="normal"><a href="#__codelineno-3-12">12</a></span>
+<span class="normal"><a href="#__codelineno-3-13">13</a></span>
+<span class="normal"><a href="#__codelineno-3-14">14</a></span>
+<span class="normal"><a href="#__codelineno-3-15">15</a></span>
+<span class="normal"><a href="#__codelineno-3-16">16</a></span>
+<span class="normal"><a href="#__codelineno-3-17">17</a></span>
+<span class="normal"><a href="#__codelineno-3-18">18</a></span>
+<span class="normal"><a href="#__codelineno-3-19">19</a></span>
+<span class="normal"><a href="#__codelineno-3-20">20</a></span>
+<span class="normal"><a href="#__codelineno-3-21">21</a></span>
+<span class="normal"><a href="#__codelineno-3-22">22</a></span>
+<span class="normal"><a href="#__codelineno-3-23">23</a></span>
+<span class="normal"><a href="#__codelineno-3-24">24</a></span>
+<span class="normal"><a href="#__codelineno-3-25">25</a></span>
+<span class="normal"><a href="#__codelineno-3-26">26</a></span>
+<span class="normal"><a href="#__codelineno-3-27">27</a></span>
+<span class="normal"><a href="#__codelineno-3-28">28</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1"></a>     _                      _                 ____ _     ___
+<a id="__codelineno-3-2" name="__codelineno-3-2"></a>    / \   _ __   __ _ _   _| | __ _ _ __     / ___| |   |_ _|
+<a id="__codelineno-3-3" name="__codelineno-3-3"></a>   / △ \ | '_ \ / _` | | | | |/ _` | '__|   | |   | |    | |
+<a id="__codelineno-3-4" name="__codelineno-3-4"></a>  / ___ \| | | | (_| | |_| | | (_| | |      | |___| |___ | |
+<a id="__codelineno-3-5" name="__codelineno-3-5"></a> /_/   \_\_| |_|\__, |\__,_|_|\__,_|_|       \____|_____|___|
+<a id="__codelineno-3-6" name="__codelineno-3-6"></a>                |___/
+<a id="__codelineno-3-7" name="__codelineno-3-7"></a>
+<a id="__codelineno-3-8" name="__codelineno-3-8"></a>Angular CLI       : 22.2.1
+<a id="__codelineno-3-9" name="__codelineno-3-9"></a>Angular           : 22.2.1
+<a id="__codelineno-3-10" name="__codelineno-3-10"></a>Node.js           : 24.21.0
+<a id="__codelineno-3-11" name="__codelineno-3-11"></a>Package Manager   : npm 10.9.4
+<a id="__codelineno-3-12" name="__codelineno-3-12"></a>Operating System  : linux x64
+<a id="__codelineno-3-13" name="__codelineno-3-13"></a>
+<a id="__codelineno-3-14" name="__codelineno-3-14"></a>┌───────────────────────────┬───────────────────┬───────────────────┐
+<a id="__codelineno-3-15" name="__codelineno-3-15"></a>│ Package                   │ Installed Version │ Requested Version │
+<a id="__codelineno-3-16" name="__codelineno-3-16"></a>├───────────────────────────┼───────────────────┼───────────────────┤
+<a id="__codelineno-3-17" name="__codelineno-3-17"></a>│ @angular/build            │ 22.2.1            │ ^22.2.1           │
+<a id="__codelineno-3-18" name="__codelineno-3-18"></a>│ @angular/cli              │ 22.2.1            │ ^22.2.1           │
+<a id="__codelineno-3-19" name="__codelineno-3-19"></a>│ @angular/common           │ 22.2.1            │ ^22.2.0           │
+<a id="__codelineno-3-20" name="__codelineno-3-20"></a>│ @angular/compiler         │ 22.2.1            │ ^22.2.0           │
+<a id="__codelineno-3-21" name="__codelineno-3-21"></a>│ @angular/compiler-cli     │ 22.2.1            │ ^22.2.0           │
+<a id="__codelineno-3-22" name="__codelineno-3-22"></a>│ @angular/core             │ 22.2.1            │ ^22.2.0           │
+<a id="__codelineno-3-23" name="__codelineno-3-23"></a>│ @angular/forms            │ 22.2.1            │ ^22.2.0           │
+<a id="__codelineno-3-24" name="__codelineno-3-24"></a>│ @angular/platform-browser │ 22.2.1            │ ^22.2.0           │
+<a id="__codelineno-3-25" name="__codelineno-3-25"></a>│ @angular/router           │ 22.2.1            │ ^22.2.0           │
+<a id="__codelineno-3-26" name="__codelineno-3-26"></a>│ rxjs                      │ 7.8.2             │ ~7.8.0            │
+<a id="__codelineno-3-27" name="__codelineno-3-27"></a>│ typescript                │ 6.0.3             │ ~6.0.2            │
+<a id="__codelineno-3-28" name="__codelineno-3-28"></a>└───────────────────────────┴───────────────────┴───────────────────┘
+</code></pre></div></td></tr></table></div>
+<p>De kolom <em>[Requested Version]</em> geeft de versies weer die <em>[package.json]</em> vraagt; de kolom <em>[Installed Version]</em> geeft de versies weer die <em>[npm]</em> daadwerkelijk heeft geïnstalleerd. De versies van <em>[Ionic]</em> en <em>[Capacitor]</em> staan niet in deze tabel, die is voorbehouden aan pakketten van <em>[Angular]</em>; het commando <strong><em>[npm ls --depth=0]</em></strong> toont ze allemaal. Het commando <strong><em>[npx cap doctor]</em></strong> is voor <em>[Capacitor]</em> het equivalent van <em>[flutter doctor]</em>:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-4-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1"></a>npx cap doctor
+</code></pre></div></td></tr></table></div>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-5-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-5-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-5-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-5-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-5-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-5-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-5-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-5-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-5-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-5-10">10</a></span>
+<span class="normal"><a href="#__codelineno-5-11">11</a></span>
+<span class="normal"><a href="#__codelineno-5-12">12</a></span>
+<span class="normal"><a href="#__codelineno-5-13">13</a></span>
+<span class="normal"><a href="#__codelineno-5-14">14</a></span>
+<span class="normal"><a href="#__codelineno-5-15">15</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1"></a>💊   Capacitor Doctor  💊
+<a id="__codelineno-5-2" name="__codelineno-5-2"></a>
+<a id="__codelineno-5-3" name="__codelineno-5-3"></a>Latest Dependencies:
+<a id="__codelineno-5-4" name="__codelineno-5-4"></a>
+<a id="__codelineno-5-5" name="__codelineno-5-5"></a>  @capacitor/cli: 8.5.2
+<a id="__codelineno-5-6" name="__codelineno-5-6"></a>  @capacitor/core: 8.5.2
+<a id="__codelineno-5-7" name="__codelineno-5-7"></a>  @capacitor/android: 8.5.2
+<a id="__codelineno-5-8" name="__codelineno-5-8"></a>  @capacitor/ios: 8.5.2
+<a id="__codelineno-5-9" name="__codelineno-5-9"></a>
+<a id="__codelineno-5-10" name="__codelineno-5-10"></a>Installed Dependencies:
+<a id="__codelineno-5-11" name="__codelineno-5-11"></a>
+<a id="__codelineno-5-12" name="__codelineno-5-12"></a>  @capacitor/ios: not installed
+<a id="__codelineno-5-13" name="__codelineno-5-13"></a>  @capacitor/cli: 8.5.2
+<a id="__codelineno-5-14" name="__codelineno-5-14"></a>  @capacitor/core: 8.5.2
+<a id="__codelineno-5-15" name="__codelineno-5-15"></a>  @capacitor/android: 8.5.2
+</code></pre></div></td></tr></table></div>
+<p><em>[Capacitor]</em> vergelijkt de in het project geïnstalleerde versies met de nieuwste gepubliceerde versies. Het pakket <em>[@capacitor/ios]</em> is niet geïnstalleerd: deze cursus richt zich uitsluitend op <em>[Android]</em> (een <em>[iOS]</em> -applicatie wordt gebouwd op een <em>[Mac]</em>, met <em>[Xcode]</em>). Zodra het <em>[Android]</em>-project is aangemaakt (<strong><em>[npx cap add android]</em></strong>, zie voorbeeld 01), controleert het commando ook dit project.</p>
+<p>Het enige wat nog rest, is de applicatie in dezelfde console te starten:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-6-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1"></a>npm start
+</code></pre></div></td></tr></table></div>
+<p>open vervolgens het adres <em>[http://localhost:8100]</em> in <em>[Chrome]</em>: daar ziet u het menu met de 25 voorbeelden (zie voorbeeld 01). Anders dan bij <em>[Flutter]</em> hoeft u geen apparaat te kiezen: in de browser wordt de applicatie geserveerd door <em>[ng serve]</em>; op <em>[Android]</em> wordt ze gebouwd en vervolgens geïnstalleerd door <em>[Capacitor]</em>.</p>
+<p><strong>De tool</strong> <em>[@ionic/cli]</em> (optioneel). Het team van <em>[Ionic]</em> brengt ook een opdrachtregeltool uit, die voor het hele systeem wordt geïnstalleerd:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-7-1">1</a></span>
+<span class="normal"><a href="#__codelineno-7-2">2</a></span>
+<span class="normal"><a href="#__codelineno-7-3">3</a></span>
+<span class="normal"><a href="#__codelineno-7-4">4</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1"></a>npm install -g @ionic/cli
+<a id="__codelineno-7-2" name="__codelineno-7-2"></a>ionic start
+<a id="__codelineno-7-3" name="__codelineno-7-3"></a>ionic serve
+<a id="__codelineno-7-4" name="__codelineno-7-4"></a>ionic capacitor run android -l --external
+</code></pre></div></td></tr></table></div>
+<ul>
+<li>Regel 1: installeert het commando <em>[ionic]</em>;</li>
+<li>regel 2: maakt een nieuw project <em>[Ionic]</em> + <em>[Angular]</em> + <em>[Capacitor]</em> aan op basis van een template (<em>[blank]</em>: een lege pagina, <em>[tabs]</em>: tabbladen, <em>[sidemenu]</em>: een zijmenu), door enkele vragen te stellen;</li>
+<li>regel 3: start de ontwikkelserver (die zelf <em>[ng serve]</em> aanroept);</li>
+<li>regel 4: bouwt de applicatie, installeert die op een apparaat (<em>[Android]),</em> en laadt de applicatie opnieuw zodra de code wordt gewijzigd (<em>[-l]</em>, „live reload”); <em>[--external]</em> zorgt ervoor dat de ontwikkelserver luistert op het adres van de computer op het lokale netwerk, dat de telefoon kan bereiken.</li>
+</ul>
+<p>Dit is slechts een gemak: <em>[ionic]</em> koppelt gewoon de commando&#x27;s <em>[ng]</em> en <em>[cap]</em> aan elkaar en vereist een bestand <em>[ionic.config.json]</em> in het project (dat wordt aangemaakt door <em>[ionic start]</em>, of door <em>[ionic init]</em> voor een bestaand project). De projecten in deze cursus hebben zo&#x27;n bestand niet: ze zijn aangemaakt met <em>[ng new]</em> (zie voorbeeld 01) en we gebruiken <em>[ng]</em> en <em>[cap]</em> rechtstreeks, die deel uitmaken van het project. Dit is de meest directe manier om te zien wat er gebeurt, en ze is niet afhankelijk van tools die op de computer zijn geïnstalleerd.</p>
+<p>We beschrijven nu hoe u de tools voor het ontwikkelen van <em>[Android]</em> installeert.</p>
+<h2 id="23-android-studio-en-de-opdrachtregeltools-van-android">2.3. <span style="color: #2e74b5">Android Studio en de opdrachtregeltools van Android</span></h2>
+<p>Het doelapparaat van deze cursus is een <em>[Android]</em>-telefoon. Om de <em>[Android]</em>-applicatie te bouwen en op deze telefoon te installeren, heeft <em>[Capacitor]</em> de SDK, <em>[Android],</em> en een JDK nodig (de <em>[Java]</em>-compiler, die wordt gebruikt door de buildtool <em>[Gradle]</em>), die samen met <em>[Android Studio]</em> worden geïnstalleerd, de ontwikkelomgeving van <em>[Google]</em>. <em>[Android Studio]</em> wordt niet gebruikt om code te schrijven (de editor blijft <em>[VS Code]</em>): het dient hier om de SDK en <em>[Android]</em> te installeren en bij te werken, om emulators aan te maken en, af en toe, om het door <em>[Android]</em> <em>[Capacitor]</em> aangemaakte project te openen (<strong><em>[npx cap open android]</em></strong>).</p>
+<ol>
+<li>
+<p><strong><em>[Android Studio]</em></strong>: download het gratis van <a href="https://developer.android.com/studio"><u><span style="color: #0563c1">developer.android.com/studio,</span></u></a> en installeer het. Bij de eerste start biedt de wizard een standaardinstallatie aan: accepteer die, dan downloadt de wizard de SDK en <em>[Android]</em>.</p>
+</li>
+<li>
+<p>Open <strong><em>[SDK Manager]</em></strong> vanuit <em>[Android Studio]</em> (het menu <em>[Tools / SDK Manager]</em> wanneer een project is geopend, of <em>[More Actions / SDK Manager]</em> vanaf het startscherm): hiermee installeert en werkt u de onderdelen van de SDK en <em>[Android]</em> bij.</p>
+</li>
+<li>
+<p><em>Tabblad [SDK Platforms]</em>: controleer of een recent <em>[Android]</em>-platform is geïnstalleerd. <em>[Capacitor]</em> 8 compileert applicaties voor API 36 (<em>[Android]</em> 16);</p>
+</li>
+<li>
+<p><em>Tabblad [SDK Tools]</em>: vink <em>[Android SDK Build-Tools]</em>, <em>[Android SDK Platform-Tools]</em> (met <em>[adb]</em>, de tool die de computer met het apparaat verbindt), <em>[Android Emulator]</em> (als u op een emulator wilt testen) en <em>[Android SDK Command-line Tools (latest)]</em> (met de tool <em>[sdkmanager]</em>) aan en klik vervolgens op <em>[Apply]</em>.</p>
+</li>
+<li>
+<p>Accepteer de licenties voor de SDK en <em>[Android]</em>: <em>[Android Studio]</em> accepteert ze automatisch telkens wanneer een onderdeel wordt geïnstalleerd. Als de build van de applicatie later mislukt door een niet-geaccepteerde licentie, accepteer ze dan allemaal met de tool <em>[sdkmanager]</em> uit het pakket <em>[Android SDK Command-line Tools]</em> door op elke vraag met <em>[y]</em> te antwoorden tot de melding „All SDK package licenses accepted.” verschijnt (onder <em>[Windows]</em>, in <em>[PowerShell]</em>):</p>
+</li>
+</ol>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-8-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1"></a>&amp; "$env:LOCALAPPDATA\Android\Sdk\cmdline-tools\latest\bin\sdkmanager.bat" --licenses
+</code></pre></div></td></tr></table></div>
+<ol>
+<li>
+<p>JDK: <em>[Capacitor]</em> 8 vereist JDK 21 of hoger. Het is niet nodig er een te installeren: <em>[Android Studio]</em> wordt geleverd met een eigen JDK, <em>[JBR]</em> („JetBrains Runtime”), te vinden in de submap <em>[jbr]</em>. In recente versies van <em>[Android Studio]</em> is dat een <em>[Java]</em> 25: daarvoor is een kleine aanpassing nodig van het <em>[Android]</em>-project dat door <em>[Capacitor]</em> wordt gegenereerd (upgrade naar <em>[Gradle]</em> 9.1), zoals getoond in voorbeeld 01.</p>
+</li>
+<li>
+<p>Omgevingsvariabelen. <em>[Capacitor]</em> (<strong><em>[npx cap run android]</em></strong>) start zelf de build met <em>[Gradle]</em> en de tool <em>[adb]</em>; het moet weten waar de SDK en de JDK staan. Maak onder <em>[Windows]</em>, in Instellingen / Systeem / Systeeminformatie / Geavanceerde systeeminstellingen / Omgevingsvariabelen, twee gebruikersvariabelen aan:</p>
+</li>
+<li>
+<p><em>[ANDROID_HOME]</em>: de map van de SDK en <em>[Android]</em>; standaard <em>[C:\Users\&lt;name&gt;\AppData\Local\Android\Sdk]</em> (<em>[SDK Manager]</em> toont dit bovenaan het venster, bij <em>[Android SDK Location]</em>);</p>
+</li>
+<li><em>[JAVA_HOME]</em>: de map van de JDK van <em>[Android Studio]</em>; standaard <em>[C:\Program Files\Android\Android Studio\jbr]</em>.</li>
+</ol>
+<p>Voeg ook de map <em>[%ANDROID_HOME%\platform-tools]</em> toe aan de variabele <em>[Path]</em> zodat u <em>[adb]</em> in een console kunt typen. Als <em>[Android Studio]</em> niet op de standaardlocatie is geïnstalleerd, vereist het commando <strong><em>[npx cap open android]</em></strong> ook de variabele <em>[CAPACITOR_ANDROID_STUDIO_PATH]</em>: het pad naar het programma <em>[studio64.exe]</em>. De nieuwe variabelen zijn alleen zichtbaar voor consoles die na het aanmaken ervan zijn geopend; u moet <em>[VS Code]</em> opnieuw starten. Controleer dit in een nieuwe console:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-9-1">1</a></span>
+<span class="normal"><a href="#__codelineno-9-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1"></a>adb version
+<a id="__codelineno-9-2" name="__codelineno-9-2"></a>&amp; "$env:JAVA_HOME\bin\java" -version
+</code></pre></div></td></tr></table></div>
+<h2 id="24-een-android-emulator-inrichten">2.4. <span style="color: #2e74b5">Een Android-emulator inrichten</span></h2>
+<p>Als u geen telefoon hebt, kunt u de app testen op een <em>[Android]</em>-emulator: een virtuele telefoon die in een venster op de computer draait. <em>[Android Studio]</em> installeert het programma <em>[Android Emulator]</em> (als het is aangevinkt in <em>[SDK Manager]</em>, zie hierboven), maar levert geen direct bruikbaar virtueel apparaat: u moet er zelf een aanmaken.</p>
+<ul>
+<li><em>[Prerequisites]</em>: virtualisatie moet zijn ingeschakeld in de <em>[BIOS]</em> van de computer en onder <em>[Windows]</em> moet de functie <em>[Windows Hypervisor Platform]</em> zijn aangevinkt (<em>[Control Panel / Programs / Turn Windows features on or off]</em>), waarna een herstart nodig is. Anders start de emulator niet of blijft hij erg traag;</li>
+<li>Open <em>[Device Manager]</em> vanuit <em>[Android Studio]</em>: <em>[More Actions / Virtual Device Manager]</em> vanaf het startscherm, of <em>[Tools / Device Manager]</em> wanneer een project is geopend (afhankelijk van de versie: <em>[View / Tool Windows / Device Manager]</em>);</li>
+<li>klik op <em>[Create Device]</em>, kies een model (bijvoorbeeld <em>[Pixel 8]</em>) en daarna <em>[Next]</em>. Kies een recent systeemimage, <em>[Android],</em> voor de processor <em>[x86_64]</em> en download dat met de link <em>[Download]</em> ernaast, en klik dan op <em>[Next]</em> en <em>[Finish]</em>;</li>
+<li>start de emulator met de knop <em>[Play]</em> in <em>[Device Manager]</em>;</li>
+<li>wacht tot het welkomstscherm van <em>[Android]</em> in het emulatorvenster verschijnt: de eerste keer opstarten kan enkele minuten duren.</li>
+</ul>
+<p>Controleer vervolgens of de computer de emulator herkent. Daarvoor zijn twee commando&#x27;s:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-10-1">1</a></span>
+<span class="normal"><a href="#__codelineno-10-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1"></a>adb devices
+<a id="__codelineno-10-2" name="__codelineno-10-2"></a>npx cap run android --list
+</code></pre></div></td></tr></table></div>
+<ul>
+<li>Regel 1: <em>[adb]</em> toont de op de computer aangesloten apparaten, één per regel: hun identificatie (bijvoorbeeld <em>[emulator-5554]</em> voor de eerste emulator), gevolgd door hun status, die <em>[device]</em> moet zijn;</li>
+<li>Regel 2: in de map van een [Capacitor]-project (bijvoorbeeld <em>[examples_ionic]</em>) toont <em>[Capacitor]</em> de apparaten waarop de applicatie kan worden geïnstalleerd: aangesloten en draaiende apparaten, evenals in <em>[Android Studio]</em> aangemaakte emulators, ook als die zijn uitgeschakeld (het kan ze starten). Dit is het equivalent van <em>[flutter devices]</em>.</li>
+</ul>
+<p><strong><em>[Note]</em></strong>: als <em>[adb devices]</em> de emulator toont met de status <em>[offline]</em>, is de emulator nog niet klaar met opstarten of verkeert <em>[adb]</em> in een inconsistente toestand. Probeer het volgende in deze volgorde: (1) wacht tot het welkomstscherm verschijnt en voer het commando dan opnieuw uit; (2) start <em>[adb]</em> opnieuw met de volgende drie commando&#x27;s (onder <em>[Windows]</em>, in <em>[PowerShell]</em>); het laatste moet <em>[device]</em> tonen en niet <em>[offline]</em>; (3) kies in <em>[Device Manager]</em> in het menu <em>[Cold Boot Now]</em> <em>[⋮]</em> van het apparaat, of als laatste redmiddel <em>[Wipe Data]</em> .</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-11-1">1</a></span>
+<span class="normal"><a href="#__codelineno-11-2">2</a></span>
+<span class="normal"><a href="#__codelineno-11-3">3</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1"></a>&amp; "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe" kill-server
+<a id="__codelineno-11-2" name="__codelineno-11-2"></a>&amp; "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe" start-server
+<a id="__codelineno-11-3" name="__codelineno-11-3"></a>&amp; "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe" devices
+</code></pre></div></td></tr></table></div>
+<p>Als het probleem aanhoudt, controleert u met <em>[where.exe adb]</em> of er in <em>[Path]</em> geen andere <em>[adb]</em> van een andere versie aanwezig is: twee versies van <em>[adb]</em> die om de verbinding concurreren, veroorzaken dit probleem.</p>
+<p>Zodra de emulator is herkend, installeert het volgende commando de applicatie erop en start die, vanuit de projectmap, na <strong><em>[npx ng build]</em></strong> en <strong><em>[npx cap sync android]</em></strong> (zie voorbeeld 01); <em>[--target]</em> geeft het apparaat aan met zijn ID; anders vraagt het commando u er een te kiezen:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-12-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1"></a>npx cap run android --target emulator-5554
+</code></pre></div></td></tr></table></div>
+<p>Op de emulator heeft de computer waarop die draait het adres <em>[10.0.2.2]</em>: daar zoekt de applicatie de JSON-server (zie voorbeeld 22).</p>
+<h2 id="25-de-android-telefoon-voorbereiden">2.5. <span style="color: #2e74b5">De Android-telefoon voorbereiden</span></h2>
+<p>Om de app op een echte <em>[Android]</em>-telefoon uit te voeren, moet de telefoon zo zijn ingesteld dat hij vanaf de computer kan worden bestuurd:</p>
+<ul>
+<li>schakel de ontwikkelaarsopties in: open <em>[Settings / About phone],</em> tik daarna enkele keren (meestal 7) op <em>[Build number]</em> tot de telefoon meldt dat u ontwikkelaar bent. De exacte labels verschillen per fabrikant;</li>
+<li>schakel <em>[USB debugging]</em> in bij de <em>[Developer options]</em>  (het menu dat in de vorige stap is toegevoegd);</li>
+<li>sluit de telefoon aan op de computer met een USB-kabel die gegevens overdraagt (niet alleen de telefoon oplaadt) en accepteer op de telefoon het verzoek om USB-foutopsporing te autoriseren. Installeer onder <em>[Windows]</em>, als de telefoon niet wordt herkend, het USB-stuurprogramma van de fabrikant („OEM USB drivers”, zie <a href="https://developer.android.com/studio/run/oem-usb"><u><span style="color: #0563c1">developer.android.com/studio/run/oem-usb</span></u></a>);</li>
+<li>controleer of de computer de telefoon detecteert: die moet met de status <em>[device]</em> verschijnen in de lijst die <strong><em>[adb devices]</em></strong> toont (de status <em>[unauthorized]</em> betekent dat het autorisatieverzoek op de telefoon niet is geaccepteerd) en in de lijst die <strong><em>[npx cap run android --list]</em></strong> toont.</li>
+</ul>
+<p>De telefoon benadert de server <em>[NestJS]</em> via het IP-adres van de computer op het lokale netwerk (en niet via <em>[localhost]</em>, dat vanuit het perspectief van de telefoon de telefoon zelf is): deze configuratie wordt beschreven in voorbeeld 22 en in het hoofdstuk „Uitrol”.</p>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        Deze tutorial, geschreven door de AI <strong>Claude</strong> van Anthropic in opdracht van <strong>Serge Tahé</strong>, wordt aan het publiek ter beschikking gesteld onder de voorwaarden van de licentie
+        <em>Creative Commons Naamsvermelding – Niet-commercieel –
+        Gelijk delen 3.0 Unported</em>.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>

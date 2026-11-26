@@ -1,0 +1,1016 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Stapsgewijze inleiding tot het mobiele framework [Ionic]">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/nl-ionic-etape-par-etape-oct-2026/inleiding.html">
+      
+      
+        <link rel="prev" href="index.html">
+      
+      
+        <link rel="next" href="de-ontwikkelomgeving-inrichten.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>1. Inleiding - Stapsgewijze inleiding tot het mobiele framework [Ionic]</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "Stapsgewijze inleiding tot het mobiele framework [Ionic]";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#1-inleiding" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="Stapsgewijze inleiding tot het mobiele framework [Ionic]" class="md-header__button md-logo" aria-label="Stapsgewijze inleiding tot het mobiele framework [Ionic]" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Stapsgewijze inleiding tot het mobiele framework [Ionic]
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              1. Inleiding
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Overschakelen naar donkere modus"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Overschakelen naar donkere modus" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Overschakelen naar lichte modus"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Overschakelen naar lichte modus" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/nl-ionic-etape-par-etape-oct-2026" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="Stapsgewijze inleiding tot het mobiele framework [Ionic]" class="md-nav__button md-logo" aria-label="Stapsgewijze inleiding tot het mobiele framework [Ionic]" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Stapsgewijze inleiding tot het mobiele framework [Ionic]
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/nl-ionic-etape-par-etape-oct-2026" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Welkom
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Inleiding
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="inleiding.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Inleiding
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#11-de-rol-van-ionic-in-een-client-serverapplicatie" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1. De rol van Ionic in een client-serverapplicatie
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-gebruikte-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2. Gebruikte tools
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-schermafbeeldingen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3. Schermafbeeldingen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-de-voorbeelden" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4. De voorbeelden
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-inhoud-van-het-document" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5. Inhoud van het document
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="de-ontwikkelomgeving-inrichten.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. De ontwikkelomgeving inrichten
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="aan-de-slag-met-ionic.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Aan de slag met Ionic
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="componenten.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Componenten
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="routing.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Routing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="asynchrone-bewerkingen-en-gedeelde-toestand.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Asynchrone bewerkingen en gedeelde toestand
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="internationalisering.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Internationalisering
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="de-rdvmedecins-server-een-blackbox.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. De RdvMedecins-server, een blackbox
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="communiceren-met-de-server.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Communiceren met de server
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="tussentijdse-conclusie.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Tussentijdse conclusie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="casus-de-ionic-client-voor-de-applicatie-rdvmedecins.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. Casus: de Ionic-client voor de applicatie RdvMedecins
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="uitrol.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12. Uitrol
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="conclusie.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13. Conclusie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="bijlagen.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Bijlagen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="1-inleiding">1. <span style="color: #2e74b5">Inleiding</span></h1>
+<p>De PDF van dit document staat <a href="https://1drv.ms/b/c/f53a919f43d27eb5/IQC8f11pZ_VQQqlugH0XmuqJAWUg1T2lpIt0kkRfRyQe30s?e=FxxI4L"><u><span style="color: #0563c1">HIER</span></u></a>.</p>
+<p>De code van dit document staat <a href="https://1drv.ms/u/c/f53a919f43d27eb5/IQCDkOE0NYVIQpC8R4SvwuF1AZgcO9ycScr_EO-BACeIdVA?e=b7AMKc"><u><span style="color: #0563c1">HIER</span></u></a>.</p>
+<p>Dit document is een product van de AI Claude van Anthropic. Het volgt de cursus <a href="https://stahe.github.io/nl-flutter-etape-par-etape-sept-2026/"><u><span style="color: #0563c1">„Stapsgewijze inleiding tot het mobiele framework Flutter</span></u></a>”, waaraan het de opzet, de voorbeelden en de casus ontleent, en de cursus <a href="https://stahe.github.io/nl-angular-etape-par-etape-sept-2026/"><u><span style="color: #0563c1">„Stapsgewijze inleiding tot het webframework Angular</span></u></a>”, waaraan het de hulpmiddelen ontleent:</p>
+<ul>
+<li>In de cursus <em>[Flutter]</em> is de applicatie een <strong>mobiele</strong> app, geschreven in <em>[Dart]</em>, waarvan de engine, <em>[Flutter]</em>, elke pixel zelf rendert;</li>
+<li>In de cursus <em>[Angular]</em> is de applicatie een <strong>webapplicatie</strong>: HTML, CSS en <em>[TypeScript]</em>, uitgevoerd door een browser;</li>
+<li>In deze cursus is de applicatie BEIDE: een webapplicatie, geschreven met <em>[Angular]</em> en componenten van het framework <em>[Ionic]</em>, die de tool <em>[Capacitor]</em> verpakt tot een <em>[Android]</em>-applicatie die op de telefoon wordt geïnstalleerd. Dezelfde code, zonder enige wijziging, draait ook in een browser.</li>
+</ul>
+<p>De server blijft echter ongewijzigd: het is de JSON-server <em>[RdvMedecins]</em> uit de voorgaande lessen, geschreven met <em>[NestJS]</em>. En de schermen van de app zijn die welke lezers van de andere lessen al kennen (inloggen met CAPTCHA, agenda van de arts, afsprakenvenster, patiëntenportaal, beheer van artsen en clients, account aanmaken, Frans en Engels), aangepast voor een telefoonscherm.</p>
+<p>Het document volgt dezelfde opzet als zijn voorgangers: eerst talrijke korte voorbeelden, elk gericht op één concept van <em>[Ionic]</em> of <em>[Angular]</em>, gevolgd door een volledige casus, de client <em>[Ionic]</em> voor de applicatie <em>[RdvMedecins]</em>, waarvan alle bestanden zijn becommentarieerd. De 25 voorbeelden hebben dezelfde nummers en tonen dezelfde schermen als die in de cursus <em>[Flutter]</em> (en de cursussen <em>[React]</em> en <em>[Vue.js]</em> ): lezers die een van deze frameworks kennen, herkennen dezelfde voorbeelden, geschreven in de stijl van <em>[Ionic]</em> en <em>[Angular]</em>. Elk voorbeeld sluit bovendien af met een vergelijking met <em>[Flutter]</em>.</p>
+<p>Van lezers wordt verwacht dat zij de basis kennen van de taal <em>[TypeScript]</em> en het framework <em>[Angular]</em>: die worden behandeld in de cursussen <a href="https://stahe.github.io/nl-typescript-sept-2026/"><u><span style="color: #0563c1">„Inleiding tot de taal TypeScript aan de hand van voorbeelden”</span></u></a> en <a href="https://stahe.github.io/nl-angular-etape-par-etape-sept-2026/"><u><span style="color: #0563c1">„Stapsgewijze inleiding tot het webframework Angular</span></u></a>.” De gebruikte concepten van <em>[Angular]</em> (signals, templates, dependency injection, router, reactieve formulieren enzovoort) worden echter in de voorbeelden herhaald zodra ze nodig zijn.</p>
+<h2 id="11-de-rol-van-ionic-in-een-client-serverapplicatie">1.1. <span style="color: #2e74b5">De rol van Ionic in een client-serverapplicatie</span></h2>
+<p>De applicatie bestaat uit twee delen, die alleen via HTTP-verzoeken met elkaar communiceren:</p>
+<p><img src="images/1000000000000AF00000042CEBEC165C.png" width="605" height="231" style="width:16cm;height:6.103cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000AF00000042CEBEC165C.png" /></p>
+<ul>
+<li>1: De <em>[Ionic]</em>-applicatie, die op de telefoon draait, stuurt een HTTP-verzoek naar de server, bijvoorbeeld <strong><em>[GET /api/schedule?doctorId=1&amp;day=2026-10-05]</em></strong>;</li>
+<li>2: De server antwoordt met JSON-gegevens: de agenda van die arts voor die dag. De server genereert geen pagina&#x27;s;</li>
+<li>3: Met deze gegevens werkt <em>[Angular]</em> het scherm van de telefoon bij.</li>
+</ul>
+<p>Dit is precies de architectuur van de clients <em>[Flutter]</em>, <em>[React]</em>, <em>[Vue.js]</em> en <em>[Angular]</em>: het enige verschil is wat de weergave genereert. En in dat opzicht is <em>[Ionic]</em> het tegenovergestelde van <em>[Flutter]</em>. <em>[Flutter]</em> is een renderengine: het rendert elke pixel op het scherm zelf. <em>[Ionic]</em>rendert daarentegen niets: het is een bibliotheek van <strong>webcomponenten</strong>: nieuwe HTML-elementen, zoals <strong><em>[&lt;ion-button&gt;]</em></strong>, <strong><em>[&lt;ion-input&gt;]</em></strong>, <strong><em>[&lt;ion-list&gt;]</em></strong>, <strong><em>[&lt;ion-tabs&gt;]</em></strong> enzovoort, gemaakt met de tool <em>[Stencil]</em> van het team van <em>[Ionic]</em>, die elke browser kan weergeven. Deze componenten bootsen de native componenten van de telefoon na in twee „modi”: <em>[md]</em> (<em>[Material Design]</em>, het uiterlijk van <em>[Android]</em>) en <em>[ios]</em> (het uiterlijk van <em>[iPhone]</em>). Deze cursus dwingt overal de modus <em>[md]</em> af, ook in de browser. Omdat het gewone HTML-elementen zijn, kunnen de componenten van <em>[Ionic]</em> worden gebruikt met <em>[Angular]</em>, <em>[React]</em> of <em>[Vue.js]</em>: deze cursus gebruikt ze met <em>[Angular]</em> (het pakket <em>[@ionic/angular]</em>).</p>
+<p>De applicatie is dus een standaard <strong>webapplicatie</strong>: een HTML-pagina, een stylesheet en <em>[JavaScript]</em>-code die is gecompileerd uit <em>[TypeScript]</em>. Het is <em>[Capacitor]</em> (van hetzelfde team als <em>[Ionic]</em>) dat er een <em>[Android]</em>-applicatie van maakt:</p>
+<ul>
+<li><em>[Capacitor]</em> genereert een native <em>[Android]</em>-project, waarvan het enige scherm een <strong>WebView</strong> is: de browserengine <em>[Chrome]</em> van de telefoon, schermvullend en zonder adresbalk. De gecompileerde webapp wordt in dit project gekopieerd en WebView laadt die bij het opstarten. Voor de gebruiker is het gewoon een app zoals elke andere: een pictogram, een opstartscherm en de terugknop van <em>[Android]</em>;</li>
+<li>de <em>[JavaScript]</em>-code krijgt toegang tot de functies van de telefoon (opslag, camera, meldingen, geolocatie enzovoort) via plug-ins van <em>[Capacitor]</em>, die als brug naar de native code fungeren. Deze cursus gebruikt er twee: <em>[@capacitor/preferences]</em> (een kleine sleutel-waardeopslag op het apparaat, voorbeeld 20) en <em>[CapacitorHttp]</em> (HTTP-verzoeken die worden uitgevoerd door de native code van <em>[Android]</em>, voorbeelden 22 tot en met 25);</li>
+<li>Dezelfde code draait in een browser, waar de plug-ins een webversie hebben (de opslag van <em>[Capacitor]</em> gebruikt dan de <em>[localStorage]</em> van de browser). We ontwikkelen dus in <em>[Chrome]</em>, op telefoonformaat en met de ontwikkelaarstools, en schakelen daarna over naar <em>[Android]</em> om te testen.</li>
+</ul>
+<p>De drie lagen van de applicatie en wat ze bieden:</p>
+<ul>
+<li><em>[Angular]</em>: het applicatieframework. Het levert de componenten (een <em>[TypeScript]</em>-klasse en een HTML-template), <strong>signals</strong> (de toestand, waarvan de wijzigingen het scherm bijwerken), dependency injection (services, gedeelde toestand), de router (één adres per scherm), formulieren, de HTTP-client en „pipes” (opmaak). Lezers van de cursus <em>[Flutter]</em> herkennen het principe: de interface is een functie van de toestand. We wijzigen het scherm zelf nooit: we wijzigen de toestand en <em>[Angular]</em> werkt alles bij wat ervan afhangt;</li>
+<li><em>[Ionic]</em>: de interfacecomponenten, die lijken op die van een mobiele app (werkbalken, lijsten, velden, zwevende knoppen, tabbladen, waarschuwingsvensters, kalender enzovoort), en de navigatie van een mobiele app: een stapel pagina&#x27;s, geanimeerd zoals in <em>[Android]</em>, waarvan de terugknop de bovenste pagina van de stapel verwijdert;</li>
+<li><em>[Capacitor]</em>: de <em>[Android]</em>-applicatie en de toegang tot de telefoon.</li>
+</ul>
+<p>Anders dan bij <em>[Flutter]</em> zijn er geen extra pakketten nodig voor de communicatie met een server: <em>[Angular]</em> levert de HTTP-client, de router, formulieren en dependency injection; <em>[JavaScript]</em> levert, samen met het object <strong><em>[Intl]</em></strong>, de opmaak van datums en getallen voor elke taal; de bibliotheek <em>[RxJS]</em>, die bij <em>[Angular]</em> is inbegrepen, levert asynchrone datastromen. De vertalingen (voorbeeld 21) worden afgehandeld door een kleine klasse die speciaal voor dit doel is geschreven en die de JSON-woordenboeken leest.</p>
+<h2 id="12-gebruikte-tools">1.2. <span style="color: #2e74b5">Gebruikte tools</span></h2>
+<p>De voorbeelden zijn geschreven en getest met de volgende tools (de installatie ervan wordt beschreven in het volgende hoofdstuk en in de bijlage):</p>
+<ul>
+<li><em>[Node.js]</em> 24 en de pakketbeheerder <em>[npm]</em>: <em>[Angular CLI]</em> 22 vereist <em>[Node.js]</em> 22.22.3 (of een nieuwere versie 22), 24.15 of hoger, of 26 en later. <em>[Node.js]</em> draait ook de JSON-server;</li>
+<li><em>[Angular CLI]</em> 22.2 (het commando <em>[ng]</em>), <em>[Angular]</em> 22.2 en <em>[TypeScript]</em> 6.0;</li>
+<li><em>[Ionic]</em> 9.0 (het pakket <em>[@ionic/angular]</em> 9.0.6) en de bijbehorende pictogrammen, <em>[ionicons]</em> 8.1;</li>
+<li><em>[Capacitor]</em> 8.5 (de pakketten <em>[@capacitor/core]</em>, <em>[@capacitor/android]</em> en <em>[@capacitor/cli]</em>) en de plug-in <em>[@capacitor/preferences]</em> 8.0;</li>
+<li>de editor <em>[Visual Studio Code]</em> en de extensies <em>[Angular Language Service]</em> en <em>[Ionic]</em>;</li>
+<li><em>[Android Studio]</em>, voor de SDK <em>[Android]</em>, de bijbehorende JDK en het beheer van emulators: een <em>[Android]</em> <strong>-emulator</strong> (een gesimuleerde telefoon op de computer) of een echte <em>[Android]</em>-telefoon die op de computer is aangesloten;</li>
+<li>de browser <em>[Chrome]</em>, voor het ontwikkelen en debuggen van de applicatie, zowel op de computer als op de telefoon;</li>
+<li>het [MySQL]-dbms (of <em>[MariaDB]</em>), bijvoorbeeld dat van <em>[Laragon]</em> onder <em>[Windows]</em>: het is vereist voor de JSON-server, zoals beschreven in het hoofdstuk waarin die wordt geïntroduceerd;</li>
+<li>het opdrachtregelprogramma <em>[curl]</em>, dat de ruwe HTTP-antwoorden weergeeft.</li>
+</ul>
+<p>De gebruikte pakketten zijn die uit de bestanden <em>[package.json]</em> van de twee <em>[Ionic]</em>-projecten, die identiek zijn: <em>[@angular/...]</em> 22.2, <em>[@ionic/angular]</em> 9.0, <em>[ionicons]</em> 8.1, <em>[@capacitor/...]</em> 8.5, <em>[@capacitor/app]</em> 8.1, <em>[@capacitor/preferences]</em> 8.0, <em>[rxjs]</em> 7.8 en, uitsluitend voor ontwikkeling, <em>[typescript]</em> 6.0, <em>[prettier]</em> 3 (opmaak van de code) en <em>[playwright]</em> 1.56 (schermafbeeldingen).</p>
+<h2 id="13-schermafbeeldingen">1.3. <span style="color: #2e74b5">Schermafbeeldingen</span></h2>
+<p>De schermafbeeldingen in dit document zijn automatisch gegenereerd door programma&#x27;s die de bibliotheek <em>[Playwright]</em> gebruiken (mappen <em>[captures/]</em> van beide <em>[Ionic]</em>-projecten). Het programma <em>[captures/captures.mjs]</em> bestuurt een <em>[Chromium]</em>-browser (de vrije versie van <em>[Chrome]</em>) op het formaat van een <em>[Android]</em>-telefoon: 412 x 892 punten, met 2,625 pixels per punt, wat afbeeldingen van 1082 x 2342 pixels oplevert. Voor elk voorbeeld voert het een „scenario” uit uit de map <em>[captures/scenarios/]</em>: het opent de voorbeeldpagina, werkt er net als een gebruiker mee (tekst invoeren, op knoppen drukken) en slaat het scherm vervolgens op als afbeeldingsbestand.</p>
+<p>Het zijn dus echte schermafbeeldingen van de applicatie, gerenderd door de engine van <em>[Chrome]</em>, precies dezelfde als die van de WebView van de telefoon; alleen de statusbalk van de telefoon (tijd, batterij) en het schermtoetsenbord ontbreken. De lezer kan ze opnieuw maken (de app moet draaien; zie hieronder):</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
+<span class="normal"><a href="#__codelineno-0-2">2</a></span>
+<span class="normal"><a href="#__codelineno-0-3">3</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a>npx playwright install chromium
+<a id="__codelineno-0-2" name="__codelineno-0-2"></a>npm run captures
+<a id="__codelineno-0-3" name="__codelineno-0-3"></a>node captures/captures.mjs 05 17
+</code></pre></div></td></tr></table></div>
+<ul>
+<li>regel 1: slechts eenmalig: downloadt de browser <em>[Chromium]</em> die door <em>[Playwright]</em> wordt gebruikt;</li>
+<li>regel 2: maakt alle schermafbeeldingen opnieuw in de map <em>[captures/images/]</em>;</li>
+<li>regel 3: maakt alleen die van de voorbeelden 05 en 17 opnieuw.</li>
+</ul>
+<p>Voor de schermafbeeldingen van de voorbeelden 22 tot en met 25 en van de casus moet de JSON-server bovendien in de „testmodus” voor de CAPTCHA draaien (zie het hoofdstuk over de server).</p>
+<h2 id="14-de-voorbeelden">1.4. <span style="color: #2e74b5">De voorbeelden</span></h2>
+<p>De code in dit document is verdeeld over drie mappen:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
+<span class="normal"><a href="#__codelineno-1-2">2</a></span>
+<span class="normal"><a href="#__codelineno-1-3">3</a></span>
+<span class="normal"><a href="#__codelineno-1-4">4</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1"></a>ionic-etape-par-etape-oct-2026/
+<a id="__codelineno-1-2" name="__codelineno-1-2"></a>├── examples_ionic/            the 25 small Ionic examples (a single project)
+<a id="__codelineno-1-3" name="__codelineno-1-3"></a>├── rdvmedecins-nestjs-json/   the RdvMedecins JSON server (the "black box")
+<a id="__codelineno-1-4" name="__codelineno-1-4"></a>└── rdvmedecins_ionic/         the Ionic client of the case study
+</code></pre></div></td></tr></table></div>
+<p>De voorbeelden vormen één enkel project, <em>[Ionic]</em>: een startpagina, het voorbeeldenmenu en één pagina per voorbeeld, elk in een eigen map <em>[src/app/]</em> (voorbeeld 01 beschrijft het project in detail):</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-2-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-2-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-2-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-2-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-2-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-2-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-2-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-2-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-2-10">10</a></span>
+<span class="normal"><a href="#__codelineno-2-11">11</a></span>
+<span class="normal"><a href="#__codelineno-2-12">12</a></span>
+<span class="normal"><a href="#__codelineno-2-13">13</a></span>
+<span class="normal"><a href="#__codelineno-2-14">14</a></span>
+<span class="normal"><a href="#__codelineno-2-15">15</a></span>
+<span class="normal"><a href="#__codelineno-2-16">16</a></span>
+<span class="normal"><a href="#__codelineno-2-17">17</a></span>
+<span class="normal"><a href="#__codelineno-2-18">18</a></span>
+<span class="normal"><a href="#__codelineno-2-19">19</a></span>
+<span class="normal"><a href="#__codelineno-2-20">20</a></span>
+<span class="normal"><a href="#__codelineno-2-21">21</a></span>
+<span class="normal"><a href="#__codelineno-2-22">22</a></span>
+<span class="normal"><a href="#__codelineno-2-23">23</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1"></a>examples_ionic/
+<a id="__codelineno-2-2" name="__codelineno-2-2"></a>├── angular.json               the Angular project configuration
+<a id="__codelineno-2-3" name="__codelineno-2-3"></a>├── capacitor.config.ts        the Capacitor configuration
+<a id="__codelineno-2-4" name="__codelineno-2-4"></a>├── package.json               the packages and the scripts of the project
+<a id="__codelineno-2-5" name="__codelineno-2-5"></a>├── proxy.conf.json            the relay to the JSON server (examples 22 to 25)
+<a id="__codelineno-2-6" name="__codelineno-2-6"></a>├── captures/                  the making of the screenshots
+<a id="__codelineno-2-7" name="__codelineno-2-7"></a>├── public/                    files delivered as is (icon, images, dictionaries)
+<a id="__codelineno-2-8" name="__codelineno-2-8"></a>└── src/
+<a id="__codelineno-2-9" name="__codelineno-2-9"></a>    ├── index.html             the page that hosts the application
+<a id="__codelineno-2-10" name="__codelineno-2-10"></a>    ├── main.ts                the entry point
+<a id="__codelineno-2-11" name="__codelineno-2-11"></a>    ├── styles.scss            the styles of the whole application
+<a id="__codelineno-2-12" name="__codelineno-2-12"></a>    └── app/
+<a id="__codelineno-2-13" name="__codelineno-2-13"></a>        ├── app.ts             the root component
+<a id="__codelineno-2-14" name="__codelineno-2-14"></a>        ├── app.routes.ts      the routes: one address per example
+<a id="__codelineno-2-15" name="__codelineno-2-15"></a>        ├── examples.ts        the list of the 25 examples
+<a id="__codelineno-2-16" name="__codelineno-2-16"></a>        ├── home/              the menu of the examples
+<a id="__codelineno-2-17" name="__codelineno-2-17"></a>        ├── common/            the code shared by examples 22 to 25
+<a id="__codelineno-2-18" name="__codelineno-2-18"></a>        ├── ex01-first-application/
+<a id="__codelineno-2-19" name="__codelineno-2-19"></a>        │   ├── ex01.page.ts   the page of example 01 (its class)
+<a id="__codelineno-2-20" name="__codelineno-2-20"></a>        │   └── ex01.page.html (its template)
+<a id="__codelineno-2-21" name="__codelineno-2-21"></a>        ├── ex02-state/
+<a id="__codelineno-2-22" name="__codelineno-2-22"></a>        ├── ...
+<a id="__codelineno-2-23" name="__codelineno-2-23"></a>        └── ex25-server-errors/
+</code></pre></div></td></tr></table></div>
+<p>De mappen <em>[node_modules/]</em> (de pakketten) en <em>[android/]</em> (het <em>[Android]</em>-project) worden niet meegeleverd: de eerste wordt gevuld door <em>[npm install]</em> en de tweede wordt gegenereerd door <em>[Capacitor]</em>. In een console die is geopend in de map <em>[examples_ionic]</em> (in <em>[VS Code]</em>: menu Terminal / New Terminal):</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1">1</a></span>
+<span class="normal"><a href="#__codelineno-3-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1"></a>npm install
+<a id="__codelineno-3-2" name="__codelineno-3-2"></a>npm start
+</code></pre></div></td></tr></table></div>
+<ul>
+<li>Regel 1: eenmalig, voor alle voorbeelden: downloadt de pakketten die <em>[package.json]</em> beschrijft in de map <em>[node_modules/]</em>;</li>
+<li>regel 2: start <em>[ng serve]</em>, de ontwikkelserver van <em>[Angular]</em>, op het adres <em>[http://localhost:8100]</em>.</li>
+</ul>
+<p>Open dit adres in <em>[Chrome]</em>: de startpagina toont de 25 voorbeelden, gegroepeerd per hoofdstuk; door op een voorbeeld te tikken opent u het, en met de terugknop op de werkbalk gaat u terug naar het menu. U kunt ook rechtstreeks naar een voorbeeld gaan met het bijbehorende adres: <em>[http://localhost:8100/ex05]</em> voor voorbeeld 05. Om de app op telefoonformaat te bekijken, opent u de ontwikkelaarstools (F12) en daarna de balk voor apparaatemulatie (Ctrl+Shift+M). Zolang <em>[ng serve]</em> draait, wordt elke bestandswijziging direct gecompileerd en toegepast in de browser; Ctrl+C stopt de server.</p>
+<p>Op <em>[Android]</em> wordt de voorbeeldapplicatie in één keer geïnstalleerd, samen met de 25 voorbeelden en het menu:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-4-1">1</a></span>
+<span class="normal"><a href="#__codelineno-4-2">2</a></span>
+<span class="normal"><a href="#__codelineno-4-3">3</a></span>
+<span class="normal"><a href="#__codelineno-4-4">4</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1"></a>npx cap add android
+<a id="__codelineno-4-2" name="__codelineno-4-2"></a>npx ng build
+<a id="__codelineno-4-3" name="__codelineno-4-3"></a>npx cap sync android
+<a id="__codelineno-4-4" name="__codelineno-4-4"></a>npx cap run android
+</code></pre></div></td></tr></table></div>
+<ul>
+<li>Regel 1: eenmalig uitvoeren: maakt de map <em>[android/]</em> en een volledig <em>[Android Studio]</em>-project aan;</li>
+<li>regel 2: compileert de webapplicatie naar de map <em>[dist/examples_ionic/browser/]</em>;</li>
+<li>regel 3: kopieert die naar het <em>[Android]</em>-project;</li>
+<li>regel 4: bouwt de <em>[Android]</em>-applicatie, installeert die op een draaiende emulator of een aangesloten telefoon (het commando vraagt welke, als er meerdere zijn) en start de applicatie.</li>
+</ul>
+<p>Regels 2 tot en met 4 moeten na elke codewijziging opnieuw worden uitgevoerd. Voorbeeld 01 laat ook zien hoe u het automatisch herladen van <em>[ng serve]</em> op de telefoon inschakelt.</p>
+<p>De voorbeelden 22 tot en met 25 bevragen de JSON-server en de server van <em>[RdvMedecins]</em>: die moeten geïnstalleerd zijn en draaien, zoals uitgelegd in het hoofdstuk dat eraan is gewijd. In de browser stuurt de ontwikkelserver de verzoeken <em>[/api]</em> door (bestand <em>[proxy.conf.json]</em>); op de emulator maken ze verbinding met de server op het adres <em>[http://10.0.2.2:8080]</em> (zie voorbeeld 22).</p>
+<h2 id="15-inhoud-van-het-document">1.5. <span style="color: #2e74b5">Inhoud van het document</span></h2>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Hoofdstuk</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Inhoud</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Voorbeelden</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Aan de slag met Ionic</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">een Ionic-project (Angular + Capacitor), Ionic-componenten, toestand (signal, computed, effect), templates (@if, @for), gebeurtenissen, alle veldtypen, een reducer, validatie, reactieve formulieren, opmaak (Intl, pipes)</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">01 tot en met 09</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Componenten</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Inputs (input), outputs (output, model), compositie (content projection, ng-template), levenscyclus, dependency injection (services, inject), directives en animaties, bevestigingsdialoog (AlertController)</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">10 tot en met 16</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Routing</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">De router van Angular en ion-router-outlet: routes, parameters, shell met ion-tabs, lazy loading, 404-pagina, guards</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">17 en 18</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Asynchrone bewerkingen en gedeelde toestand</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Promise, Observable (RxJS), timers, debouncing, verouderde antwoorden, async pipe, toSignal, resource, een op signals gebaseerde service, @capacitor/preferences, donker thema</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">19 en 20</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Internationalisering</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Een app in het Frans en het Engels</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">21</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">De RdvMedecins-server, een blackbox</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">De JSON-server installeren, de API ervan, curl-voorbeelden</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">-</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Communiceren met de server</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">HttpClient, de ontwikkelproxy, het serveradres, CapacitorHttp op Android, de httpOnly-tokencookie (opgeslagen door de browser of door Android), een toegangslaag tot de API, serverfouten</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">22 tot en met 25</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Casus</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">de Ionic-client van de applicatie RdvMedecins</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">-</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Uitrol</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">De gecompileerde webclient, geserveerd door de JSON-server; de Android-applicatie</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">-</div></td></tr></table>
+
+<p>Elk voorbeeld wordt gepresenteerd met de volledige code, regel voor regel becommentarieerd, en met schermafbeeldingen van de uitvoering. De code zelf is uitgebreid becommentarieerd: deze commentaren maken deel uit van de cursus.</p>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        Deze tutorial, geschreven door de AI <strong>Claude</strong> van Anthropic in opdracht van <strong>Serge Tahé</strong>, wordt aan het publiek ter beschikking gesteld onder de voorwaarden van de licentie
+        <em>Creative Commons Naamsvermelding – Niet-commercieel –
+        Gelijk delen 3.0 Unported</em>.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>
